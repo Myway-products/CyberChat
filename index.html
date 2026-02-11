@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دخول Cyber Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loginScreen">
+    <h1>مرحبًا بك في Cyber Chat</h1>
+    <input type="password" id="passwordInput" placeholder="ادخل كلمة المرور">
+    <button id="loginBtn">دخول</button>
+    <p id="loginError"></p>
+</div>
+
+<div id="chatScreen" class="hidden">
+    <h2>🛡️ شات الأمن السيبراني</h2>
+    <div id="messages"></div>
+    <form id="chatForm">
+        <input id="msgInput" autocomplete="off" placeholder="اكتب رسالتك...">
+        <input type="file" id="fileInput">
+        <button type="submit">ارسال</button>
+    </form>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to bottom right, #0f0c29, #302b63, #24243e);
+    color: #fff;
+}
+
+.hidden {
+    display: none;
+}
+
+#loginScreen, #chatScreen {
+    max-width: 500px;
+    margin: 50px auto;
+    background: rgba(0,0,0,0.7);
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+#loginScreen input, #chatForm input {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+}
+
+#loginScreen button, #chatForm button {
+    padding: 10px 20px;
+    background-color: #00ffcc;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#loginScreen button:hover, #chatForm button:hover {
+    background-color: #00e6b8;
+}
+
+#messages {
+    max-height: 300px;
+    overflow-y: auto;
+    text-align: right;
+    margin-bottom: 10px;
+    border: 1px solid #00ffcc;
+    padding: 10px;
+    border-radius: 10px;
+}
